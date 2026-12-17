@@ -551,32 +551,63 @@ export default function BirthdayPage() {
                     </button>
                   </>
                 ) : (
-                  <motion.div
-                    initial={{ opacity: 0, y: 20 }}
-                    animate={{ opacity: 1, y: 0 }}
-                  >
-                    <p className="mb-6 font-serif text-2xl text-[#ad5579]">
-                      My dear Aarnnavie, ❤️
-                    </p>
+                 
+<motion.div
+  initial={{ opacity: 0, y: 20 }}
+  animate={{ opacity: 1, y: 0 }}
+>
+  <p className="mb-6 font-serif text-2xl text-[#ad5579]">
+    Happy Birthday, My Precious Princess AARNNAVIE! ❤️
+  </p>
 
-                    <p className="text-left text-sm leading-8 text-[#806970]">
-                      From the moment you came into my life, you filled it
-                      with a happiness I cannot describe.
-                      <br /><br />
-                      Watching you grow, follow your dreams, teach with
-                      passion, and dance with joy makes me incredibly proud.
-                      <br /><br />
-                      Always believe in yourself. Be brave, be kind, and never
-                      stop smiling. No matter where life takes you, remember
-                      that your Dad will always be cheering for you.
-                      <br /><br />
-                      May every dream in your heart come true.
-                    </p>
+  <p className="mb-5 text-sm leading-8 text-[#806970]">
+    18th December — the beautiful day when my world became brighter
+    and my heart discovered a whole new meaning of love.
+  </p>
 
-                    <p className="mt-7 font-serif text-xl italic text-[#ad5579]">
-                      Forever your loving Dad. ❤️
-                    </p>
-                  </motion.div>
+  <p className="mb-5 text-sm leading-8 text-[#806970]">
+    You are my little miracle, my greatest happiness, my priceless
+    treasure and one of God's most beautiful blessings.
+  </p>
+
+  <p className="mb-5 text-sm leading-8 text-[#806970]">
+    May your life be filled with endless smiles, extraordinary
+    achievements, divine protection and unconditional love.
+  </p>
+
+  <p className="mb-5 text-sm leading-8 text-[#806970]">
+    Dream beyond the stars, walk with confidence, grow with kindness
+    and always believe in yourself.
+  </p>
+
+  <p className="mb-5 text-sm leading-8 text-[#806970]">
+    No matter how tall you grow or how far you go, you will forever
+    remain Daddy's little princess.
+  </p>
+
+  <div className="my-7 rounded-2xl bg-pink-50 p-5">
+    <p className="font-serif text-lg font-bold leading-8 text-[#ad5579]">
+      My Pride.
+      <br />
+      My Happiness.
+      <br />
+      My Forever Blessing. ❤️
+    </p>
+  </div>
+
+  <p className="mb-5 font-serif text-xl text-[#ad5579]">
+    Happy Birthday, AARNNAVIE!
+  </p>
+
+  <p className="mt-7 font-serif text-lg italic text-[#806970]">
+    With endless love and blessings,
+  </p>
+
+  <p className="mt-2 font-serif text-xl font-bold text-[#ad5579]">
+    Your Daddy ❤️
+  </p>
+</motion.div>
+
                 )}
               </motion.div>
 
